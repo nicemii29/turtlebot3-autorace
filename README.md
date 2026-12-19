@@ -45,7 +45,7 @@ flowchart TD
     V --> R["TurtleBot3"]
 ```
 
-Each mission is a ROS 2 node with a Boolean activation topic. Mission-specific logic returns control to lane following through `/lane_state` and `/lane_mode`. The central core node sequences all six missions and a final lane-following segment using Boolean state topics, completion callbacks and delayed activation timers. Individual mission nodes can also be tested manually. The implementation does not include a dedicated velocity arbiter.
+Each mission is a ROS 2 node with a Boolean activation topic. Mission-specific logic returns control to lane following through `/lane_state` and `/lane_mode`. The central core node sequences all six missions and a final lane-following segment using Boolean state topics, completion callbacks and delayed activation timers. Individual mission nodes can also be tested manually. 
 
 ## Implemented modules
 
@@ -77,7 +77,7 @@ Construction and parking use 0.1-second ROS timers to advance timed motion state
 
 For the tunnel, we use an [occupancy map](maps/map.pgm) and [map configuration](maps/map.yaml) with a resolution of 0.05 m/cell. The core coordinates the transition between camera-based driving and map-based navigation.
 
-The intended sequence is traffic light → intersection → construction → parking → level crossing → tunnel → final lane following. Completion messages trigger the next phase; timed activation allows the robot to continue lane following between missions.
+The mission sequence is traffic light → intersection → construction → parking → level crossing → tunnel → final lane following. Completion messages trigger the next phase; timed activation allows the robot to continue lane following between missions.
 
 ## Repository guide
 
@@ -85,12 +85,5 @@ The intended sequence is traffic light → intersection → construction → par
 - [Tunnel map files](maps) — PGM occupancy grid and YAML configuration.
 - [Reproduction guide](docs/reproduction.md) — workspace setup and launch instructions.
 - [Technical notes (Korean)](docs/technical-notes-ko.md) — algorithms, design decisions and lessons learned.
-
-## Future work
-
-- Adapt color thresholds to changing lighting conditions.
-- Replace time-based parking and avoidance maneuvers with odometry-based motion feedback.
-- Parameterize tunnel poses and Nav2 configuration for different tracks.
-- Improve mission transitions, velocity command arbitration and final shutdown handling.
 
 **Tools:** ROS 2 · Python · OpenCV · NumPy · Nav2 · TurtleBot3 · Jetson Orin NX (project hardware)
