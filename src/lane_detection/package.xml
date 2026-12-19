@@ -3,7 +3,7 @@
 <package format="3">
   <name>lane_detection</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Camera-based lane detection and steering control</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
