@@ -3,7 +3,7 @@
 <package format="3">
   <name>intersection</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Intersection sign detection and direction control</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
