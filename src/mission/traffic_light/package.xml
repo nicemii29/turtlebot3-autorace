@@ -3,7 +3,7 @@
 <package format="3">
   <name>traffic_light</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Traffic light recognition and lane activation</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
