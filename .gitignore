@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+build/
+install/
+log/
+.vscode/
+.DS_Store
+
+# 캘리브레이션 촬영 원본 (용량이 크고 사람이 찍혀 있음)
+src/camera_ros/camera_ros/calibration_images/
+
+.venv/
+.env
+.env.*
+.pytest_cache/
+Thumbs.db
