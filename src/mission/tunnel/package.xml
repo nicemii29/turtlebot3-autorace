@@ -3,7 +3,7 @@
 <package format="3">
   <name>tunnel</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Tunnel entrance detection and Nav2 navigation</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
