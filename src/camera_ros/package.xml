@@ -3,7 +3,7 @@
 <package format="3">
   <name>camera_ros</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Camera calibration and compressed image publishing</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
