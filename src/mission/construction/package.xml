@@ -3,7 +3,7 @@
 <package format="3">
   <name>construction</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>LiDAR-based construction obstacle avoidance</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
