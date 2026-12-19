@@ -3,7 +3,7 @@
 <package format="3">
   <name>level_crossing</name>
   <version>0.0.0</version>
-  <description>TODO: Package description</description>
+  <description>Level crossing detection and stop/resume control</description>
   <maintainer email="you@example.com">your_name</maintainer>
   <license>TODO: License declaration</license>
 
