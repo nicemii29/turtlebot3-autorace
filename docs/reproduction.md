@@ -43,7 +43,7 @@ ros2 run camera_ros calibration
 
 The launch file below starts the lane controller and six mission nodes; it does not launch a complete TurtleBot3 bringup or Nav2 stack.
 
-Only proceed in simulation, or with the physical platform secured on blocks and wheel actuation disabled until topic behavior is verified. Multiple nodes can publish velocity messages; inspect and enforce command arbitration before enabling motion. Do not activate competing missions simultaneously.
+Before driving, check `/cmd_vel` with wheel actuation disabled. Only one mission should control motion at a time.
 
 ```bash
 ros2 launch core missions.launch.py
@@ -57,7 +57,7 @@ For an isolated traffic-light test, with motion disabled, publish the activation
 ros2 topic pub --once /traffic_light_state std_msgs/msg/Bool "{data: true}"
 ```
 
-Start the central mission controller only after camera, mission and required Nav2 nodes are ready, and after validating state transitions and velocity arbitration with motion disabled.
+After verifying the camera, mission and Nav2 nodes with motion disabled, launch the core.
 
 ```bash
 ros2 launch core core.launch.py
